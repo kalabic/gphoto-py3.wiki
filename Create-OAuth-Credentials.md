@@ -32,8 +32,10 @@ Now download credentials json file or copy/paste client ID and client secret fro
 
 ***
 
-With everything configured, script is finally ready to [[authenticate|Authenticate And Give Permissions]] and use Google Photo APIs. See [[example usage|Home#Example usage]].
+With everything configured, script is finally ready to [[authenticate|Home#Authenticate And Give Permissions]] and use Google Photo APIs. See [[example usage|Home#Example usage]].
 
 <p align="center">
   <img src="https://lh3.googleusercontent.com/pw/AJFCJaXc2JF2O5cM4mf9FSCnvJY0VqgtS-ewPqPvalgnuZiFt7dVI4YzjNPTQVpA1TTs3MocrKxDHHP_Z-wYPLC3ru1rBnlRXjLLm17BsSRzCl6HVyllVs8=w0" alt=""/>
 </p>
+
+Next: [[Authenticate And Give Permissions|Home#Authenticate And Give Permissions]]
