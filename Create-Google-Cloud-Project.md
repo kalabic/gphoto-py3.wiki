@@ -46,7 +46,7 @@ And enable it:
 
 ***
 
-Google Photo API is now enabled for the project. Continue to next part to configure the first step of authentication that is triggered when script starts using APIs, and that is consent screen opened in default system browser.
+Google Photo API is now enabled for the project. Continue to [[next part|Configure OAuth Consent Screen And Publish]] to configure the first step of authentication that is triggered when script starts using APIs, and that is consent screen opened in default system browser.
 
 <p align="center">
   <img src="https://lh3.googleusercontent.com/pw/AJFCJaVtferWfw4dpjAGiDjFa5BwrBam-wPhpD1VDdD6Kgk0i0rECqpbDIIna1EPdX0YQDRVgBWPoO9q2LGvHOpORDNd13Eqfvs9iwVTfBFaiWuXUX99JBc=w0" alt=""/>
