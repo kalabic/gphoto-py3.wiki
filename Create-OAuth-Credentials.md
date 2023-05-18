@@ -1,6 +1,6 @@
 ***
 
-Click "Create credentials":
+Go to "APIs & Services" > "Credentials", click "Create credentials":
 
 <p align="center">
   <img src="https://lh3.googleusercontent.com/BJEgb29iNTDuITgo5k3eXmt1SDWsacDlk_b6odOIfNoF5zgB6rk7lmIG9dI4fptNOyvQJ2OxyuQ1fM6I-afbeubKtVM6W_XLjm1gzAKT1CfugBTgYkd7wKbaNuICX6x2w_bTHxF2uw=w0" alt=""/>
@@ -32,7 +32,7 @@ Now download credentials json file or copy/paste client ID and client secret fro
 
 ***
 
-With everything configured, script is finally ready to authenticate and use Google Photo APIs.
+With everything configured, script is finally ready to authenticate and use Google Photo APIs. See [[example usage|Home#Example usage]].
 
 <p align="center">
   <img src="https://lh3.googleusercontent.com/pw/AJFCJaXc2JF2O5cM4mf9FSCnvJY0VqgtS-ewPqPvalgnuZiFt7dVI4YzjNPTQVpA1TTs3MocrKxDHHP_Z-wYPLC3ru1rBnlRXjLLm17BsSRzCl6HVyllVs8=w0" alt=""/>
