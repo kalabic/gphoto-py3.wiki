@@ -10,7 +10,7 @@
   Now that you are sure `pip` and `pipenv` work, after entering working folder from Windows CMD or Linux terminal, always first start python shell with `python3.10 -m pipenv shell`
 
 ## Use Chrome or Chromium
-There's nothing you can do about it, you have to set default system browser to Chrome. Try others, but good luck.
+System browser is used for authentication and there's nothing you can do about it, you have to set default system browser to Chrome. Try others, but good luck.
 
 ## Google Photos API prerequisites
 Make sure all parts of your Google Cloud project are configured:
