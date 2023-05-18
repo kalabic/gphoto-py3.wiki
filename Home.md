@@ -22,10 +22,15 @@ Get familiar with Google's Cloud platform because Google Photos REST APIs the sc
 
 At last don't forget to update client id and client secret in `auth/client_id.json`. Authentication token will be saved in `auth/token.json`. It is possible to tell the script to use these files from different paths, but there is no need.
 
-## OAuth Consent Screen
+## Authenticate And Give Permissions
 Assuming you are now in working python shell, `pipenv install` worked without issues and `client_id.json` is updated, the `upload.py` script is ready to run.
 
-[OAuth consent screen](https://support.google.com/cloud/answer/10311615) is displayed to user the first time `python upload.py --auth` is started (from python shell). On second screen click "Show Advanced" and "Go to <your project> (unsafe)". With everything previously configured, authentication should work without issues and you are good to go to use the script without `--auth` argument any more.
+The first time `python upload.py --auth` is run (from python shell) [OAuth consent screen](https://support.google.com/cloud/answer/10311615) is opened in default system browser.
+- Choose Google account for which photos will be uploaded.
+- On second screen click "Show Advanced" and "Go to 'my project' (unsafe)".
+- Select all options to give upload permissions to the script and continue.
+
+With everything previously configured, authentication should work without issues and you are good to go to use the script without `--auth` argument any more. See [[example usage|Home#Example usage]] down below.
 
 <p align="center">
   <img src="https://lh3.googleusercontent.com/0CeQjYCLTOBdlsHGBUVzKdExg1fe1IhuubgOwKrXCOgPzC8xIbxD54-p0nR87tsyHJBgKH6fbxucNDzUTCNhLoTv2kaSpdRyoxbdr-fsFlE7vtRzDCQ2uDiD4Lrwg8prLFVfH_PyCw=w0" alt=""/>
