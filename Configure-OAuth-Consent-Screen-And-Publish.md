@@ -33,5 +33,11 @@ Click on "OAuth consent screen" (for example, here on last screen from previous 
 ***
 
 <p align="center">
+  <img src="https://lh3.googleusercontent.com/Xok5P5PISLfvVYhN4B1cI4SdB8WzOMZwzhVHkRQY7lZnu_38BVaiW4zBP_669vimbMqdBJaXIWm-BSTgz2OVBh9yO8P_2MxDEUy5yYNB0ZJ6Z-2YBDxVBw0rntKNdNDk0TeSgKST1g=w0" alt=""/>
+</p>
+
+***
+
+<p align="center">
   <img src="https://lh3.googleusercontent.com/fX8lD26n88GRXXaV-jHUc1BNxa0nKTs1qX-WSYkcLKbGEp-9PKIqB3eNlY2C4infeyv-ZHRXb8L8F1-LQWie7HN5fNyLgJpq5TLL6pbR81qiz3AqAS8GAylYYXtjPL9bITJ3LAEcKA=w0" alt=""/>
 </p>
