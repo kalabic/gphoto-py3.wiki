@@ -6,6 +6,7 @@
 And now as a normal user run `pip install pipenv` and you should be able to run `python3.10 -m pipenv shell` without issues in working folder.
 
 ## Other prerequisites
-Other pages:
-- [[Windows Environment|Windows Environment]]
-- [[Google Cloud|Google Cloud]]
+Make sure you go through all these steps:
+1. [[Windows Environment|Windows Environment]]
+2. [[Google Cloud|Google Cloud]]
+3. [[OAuth Consent Screen|OAuth Consent Screen]]
