@@ -51,3 +51,5 @@ Google Photo API is now enabled for the project. Continue to [[next part|Configu
 <p align="center">
   <img src="https://lh3.googleusercontent.com/pw/AJFCJaVtferWfw4dpjAGiDjFa5BwrBam-wPhpD1VDdD6Kgk0i0rECqpbDIIna1EPdX0YQDRVgBWPoO9q2LGvHOpORDNd13Eqfvs9iwVTfBFaiWuXUX99JBc=w0" alt=""/>
 </p>
+
+Next: [[Configure OAuth Consent Screen And Publish|Configure OAuth Consent Screen And Publish]]
