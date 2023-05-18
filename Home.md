@@ -13,17 +13,19 @@
 System browser is used for authentication and there's nothing you can do about it, you have to set default system browser to Chrome. Try others, but good luck.
 
 ## Google Photos API prerequisites
-Official documentation is here: [Get started with REST](https://developers.google.com/photos/library/guides/get-started). On this wiki are pages with steps with screenshots to make sure all parts of your Google Cloud project are configured:
-1. [[Create Google Cloud Project|Create Google Cloud Project]]
-2. [[Configure OAuth Consent Screen And Publish|Configure OAuth Consent Screen And Publish]]
-3. [[Create OAuth Credentials|Create OAuth Credentials]]
+This is not an application from app store where publisher/developer of the app provides API tokens to be used, you are both the user and the publisher in this case.
 
-Now don't forget to update client id and client secret in `auth/client_id.json`. Authentication token will be saved in `auth/token.json`. It is possible to tell the script to use these files from different paths, but there is no need.
+Get familiar with Google's Cloud platform because Google Photos REST APIs the script is using require OAuth 2.0 authentication. Check official docs [Getting started with Google Photos REST APIs](https://developers.google.com/photos/library/guides/get-started) on how to be provided with client id and secret to be stored in auth/client_id.json.  On this wiki are pages with steps with screenshots to make sure all parts of your Google Cloud project are configured:
+1. - ### [[Create Google Cloud Project|Create Google Cloud Project]]
+2. - ### [[Configure OAuth Consent Screen And Publish|Configure OAuth Consent Screen And Publish]]
+3. - ### [[Create OAuth Credentials|Create OAuth Credentials]]
+
+At last don't forget to update client id and client secret in `auth/client_id.json`. Authentication token will be saved in `auth/token.json`. It is possible to tell the script to use these files from different paths, but there is no need.
 
 ## OAuth Consent Screen
-Assuming you are now in working python shell and `pipenv install` worked without issues too, script is ready to run.
+Assuming you are now in working python shell, `pipenv install` worked without issues and `client_id.json` is updated, the `upload.py` script is ready to run.
 
-This is displayed to user the first time `python upload.py --auth` is started (from python shell). On second screen click "Show Advanced" and "Go to <your project> (unsafe)". With everything previously configured, authentication should work without issues and you are good to go to use the script without `--auth` argument any more.
+[OAuth consent screen](https://support.google.com/cloud/answer/10311615) is displayed to user the first time `python upload.py --auth` is started (from python shell). On second screen click "Show Advanced" and "Go to <your project> (unsafe)". With everything previously configured, authentication should work without issues and you are good to go to use the script without `--auth` argument any more.
 
 <p align="center">
   <img src="https://lh3.googleusercontent.com/0CeQjYCLTOBdlsHGBUVzKdExg1fe1IhuubgOwKrXCOgPzC8xIbxD54-p0nR87tsyHJBgKH6fbxucNDzUTCNhLoTv2kaSpdRyoxbdr-fsFlE7vtRzDCQ2uDiD4Lrwg8prLFVfH_PyCw=w0" alt=""/>
