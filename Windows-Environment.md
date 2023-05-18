@@ -12,11 +12,16 @@ Open Control Panel and go to "User Accounts" -> your account, click "Change my e
   <img src="https://lh3.googleusercontent.com/b5UuG9t18w9ItZtaZxG_trVU_Tv2NMs7y89T_hi8sHIKD_Pj6wVLhzL_F-YVIZY1jW89hh8J9yDrKER4JdbyOsY_HFGox2OTHy_Q0snGkquGiF2zvdDzJJTSG9lHJIutbjuFviKoXw=w0" alt=""/>
 </p>
 
+
+***
+
 Edit "Path" variable:
 
 <p align="center">
   <img src="https://lh3.googleusercontent.com/pZS0AumMNdyWIyWxnWK5xab9qUkDyfrebTRmYz4jkxGLMYPOfTWwo4QYx16fTq0YSLbbqjWZ8w0b7cflyV4NeL-T58HaKyHbAFj9thfgutsGcyfcGrzkR3BQrTZcSaSKXQZcu28bEg=w0" alt=""/>
 </p>
+
+***
 
 Click "New" and add path to `pipenv`; `%USERPROFILE%\AppData\Roaming\Python\Python310\Scripts`:
 
