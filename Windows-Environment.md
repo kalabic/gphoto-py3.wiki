@@ -1,9 +1,11 @@
-After you start python shell with `python -m pipenv shell` and `pipenv install` returns that command is not recognized, you need to add path to `pipenv` into your user local "Path" variable.
+## Issue with running pipenv from Windows CMD
+After you start python shell with `python -m pipenv shell` and `pipenv --version` or `pipenv install` returns that command is not recognized, you need to add path to `pipenv` into your user local "Path" variable. If this works for you, it means `pipenv` is already in your "Path" variable and there is no need to do these steps.
 
 <p align="center">
   <img src="https://lh3.googleusercontent.com/pw/AJFCJaVQFsYYggBm6KdU7Xmzdftimlsp5clJSlJ4DxixP1Eorko3Po2LXFGGRrCAXcEFCthRn8UFgvo4a9MTj0dCv4hLPNx_IF_wFuqvfkuWQqrEb8780n0=w0" alt=""/>
 </p>
 
+## Editing "Path" variable on Windows
 Open Control Panel and go to "User Accounts" -> your account, click "Change my environment variables":
 
 <p align="center">
