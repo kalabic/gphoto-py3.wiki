@@ -1,6 +1,6 @@
 ***
 
-There is some amount of information about your Google Cloud project presented to user on consent screen that need to be specified in Goolge Console (i.e. support email). Click on "OAuth consent screen" (on this screenshot on last screen from previous step) to enter just some basic information presented in default system browser the first time script tries to access Google Photos API:
+There is some amount of information about your Google Cloud project presented to user inside browser on consent screen that need to be specified in Google Console (i.e. support email). Click on "OAuth consent screen" to enter just some basic information (following screenshot was last screen from previous step):
 
 <p align="center">
   <img src="https://lh3.googleusercontent.com/pw/AJFCJaVtferWfw4dpjAGiDjFa5BwrBam-wPhpD1VDdD6Kgk0i0rECqpbDIIna1EPdX0YQDRVgBWPoO9q2LGvHOpORDNd13Eqfvs9iwVTfBFaiWuXUX99JBc=w0" alt=""/>
@@ -48,8 +48,10 @@ You will likely be redirected now to credentials screen, but there is a warning 
 
 ***
 
-Click "Publish App". That is it. Cloud app and its Photos APIs are now active, but without defined user credential. Add them in next step: [[Create OAuth Credentials|Create OAuth Credentials]]
+Click "Publish App". That is it, Google Photos APIs are now available, but without defined client application that is allowed to use them (client id + secret). Add it in next step: [[Create OAuth Credentials|Create OAuth Credentials]]
 
 <p align="center">
   <img src="https://lh3.googleusercontent.com/fX8lD26n88GRXXaV-jHUc1BNxa0nKTs1qX-WSYkcLKbGEp-9PKIqB3eNlY2C4infeyv-ZHRXb8L8F1-LQWie7HN5fNyLgJpq5TLL6pbR81qiz3AqAS8GAylYYXtjPL9bITJ3LAEcKA=w0" alt=""/>
 </p>
+
+Next: [[Create OAuth Credentials|Create OAuth Credentials]]
