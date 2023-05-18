@@ -1,1 +1,3 @@
-Welcome to the gphotos-upload-py3 wiki!
+Other pages:
+- [[Windows Environment|Windows Environment]]
+- TODO
