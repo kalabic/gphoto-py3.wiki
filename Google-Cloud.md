@@ -46,7 +46,7 @@ And enable it:
 
 ***
 
-Google Photo API is now enabled for this project and you can continue to creating credentials for script to use:
+Google Photo API is now enabled for the project. Continue to next part and create actual credentials the script will use when accessing this API:
 
 <p align="center">
   <img src="https://lh3.googleusercontent.com/pw/AJFCJaVtferWfw4dpjAGiDjFa5BwrBam-wPhpD1VDdD6Kgk0i0rECqpbDIIna1EPdX0YQDRVgBWPoO9q2LGvHOpORDNd13Eqfvs9iwVTfBFaiWuXUX99JBc=w0" alt=""/>
