@@ -17,3 +17,31 @@ Make sure all parts of your Google Cloud project are configured:
 1. [[Create Google Cloud Project|Create Google Cloud Project]]
 2. [[Configure OAuth Consent Screen And Publish|Configure OAuth Consent Screen And Publish]]
 3. [[Create OAuth Credentials|Create OAuth Credentials]]
+
+Now don't forget to update client id and client secret in `auth/client_id.json`. Authentication token will be saved in `auth/token.json`. It is possible to tell the script to use these files from different paths, but there is no need.
+
+## OAuth Consent Screen
+This is displayed to user the first time `python upload.py --auth` is started (from python shell). On second screen click "Show Advanced" and "Go to <your project> (unsafe)".
+
+With everything previously configured, it should work without issues and you are good to go to use the script without `--auth` argument any more.
+
+<p align="center">
+  <img src="https://lh3.googleusercontent.com/0CeQjYCLTOBdlsHGBUVzKdExg1fe1IhuubgOwKrXCOgPzC8xIbxD54-p0nR87tsyHJBgKH6fbxucNDzUTCNhLoTv2kaSpdRyoxbdr-fsFlE7vtRzDCQ2uDiD4Lrwg8prLFVfH_PyCw=w0" alt=""/>
+</p>
+
+<p align="center">
+  <img src="https://lh3.googleusercontent.com/pxlYMy9xhfLfE-F5LdDi58tjB-1fI21y8V7VpS22Ci0CZVtZcOCtIRccQtWMeo7hny66hqCABW3xraJEFxOGvFjT-vo_R4UAWSdUtfHbfO6z3Ldjd29_TOsPcKesQn3UgC5abyRxDg=w0" alt=""/>
+</p>
+
+<p align="center">
+  <img src="https://lh3.googleusercontent.com/9c7f2c85_NVlEqfgu7Rk4GVYgoI2QHvx7ARlErcgNudXlhytNrEq6otlq9EPw4RAMYNlQMyA6oEzA-oBVtCmt8C-aqGqYxpvMYZTnO2ilVHJMxiAK8N0OsvNcyGRvXonh27jBx1myA=w0" alt=""/>
+</p>
+
+## Example usage
+**NOTE:** Script can only upload to albums that it has created, it will automatically create a **NEW** album during first upload. It does not have permission to upload to albums user has created manually through Google Photos web page. Pay attention to "IS WRITABLE?" value when listing all albums using "--ls" option.
+
+```
+     Upload a photo: upload.py --up --album myalbum myphoto.jpeg
+    List all albums: upload.py --ls
+List items in album: upload.py --ls --album myalbum
+```
