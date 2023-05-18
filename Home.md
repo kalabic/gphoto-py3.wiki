@@ -21,9 +21,9 @@ Make sure all parts of your Google Cloud project are configured:
 Now don't forget to update client id and client secret in `auth/client_id.json`. Authentication token will be saved in `auth/token.json`. It is possible to tell the script to use these files from different paths, but there is no need.
 
 ## OAuth Consent Screen
-This is displayed to user the first time `python upload.py --auth` is started (from python shell). On second screen click "Show Advanced" and "Go to <your project> (unsafe)".
+Assuming you are now in working python shell and `pipenv install` worked without issues too, script is ready to run.
 
-With everything previously configured, it should work without issues and you are good to go to use the script without `--auth` argument any more.
+This is displayed to user the first time `python upload.py --auth` is started (from python shell). On second screen click "Show Advanced" and "Go to <your project> (unsafe)". With everything previously configured, authentication should work without issues and you are good to go to use the script without `--auth` argument any more.
 
 <p align="center">
   <img src="https://lh3.googleusercontent.com/0CeQjYCLTOBdlsHGBUVzKdExg1fe1IhuubgOwKrXCOgPzC8xIbxD54-p0nR87tsyHJBgKH6fbxucNDzUTCNhLoTv2kaSpdRyoxbdr-fsFlE7vtRzDCQ2uDiD4Lrwg8prLFVfH_PyCw=w0" alt=""/>
