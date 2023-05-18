@@ -9,5 +9,5 @@ And now as a normal user run `pip install pipenv` and you should be able to run 
 Make sure all these parts are configured, one by one:
 1. [[Windows Environment|Windows Environment]]
 2. [[Google Cloud|Google Cloud]]
-3. [[OAuth Consent Screen|OAuth Consent Screen]]
+3. [[Configure OAuth Consent Screen And Publish|Configure OAuth Consent Screen And Publish]]
 4. [[OAuth Credentials|OAuth Credentials]]
