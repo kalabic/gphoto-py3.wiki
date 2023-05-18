@@ -1,7 +1,7 @@
 
 ***
 
-To be able to use Google Photos APIs from the script, there needs to exist Google Cloud project managing access to Google's server APIs. If you are first time user and find yourself with empty dashboard, go on and click "Create Project" to create your first project:
+To be able to use Google Photos APIs from the script, there needs to exist Google Cloud project managing access to Google's server APIs. If you have never used Google Cloud services before and find yourself with empty dashboard, go on and click "Create Project" to create your first project:
 
 <p align="center">
   <img src="https://lh3.googleusercontent.com/-W3NC9_Ad8uksHVomuAmNU8UW_I_xZgsiPCoXSJgmblxPBHtaF2tHH33k1_LkrszfL_oWTh3-g5r1sX3wAnSguWe5hpf0-IHxYdYEHJ1OnWqEAv9mm2WMeJYZeT8X8jkJk6NF2954Q=w0" alt=""/>
