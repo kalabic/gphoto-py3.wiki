@@ -1,5 +1,5 @@
 ## Basics
-**NOTE:** On Windows this should not be necessary, skip to link "Windows Environment" down below.
+**NOTE:** On Windows this check should not be necessary (to have issues with `pip`), so skip to other prerequisites down below.
 
 (Linux, others): If you have fresh python3.10 installation, check that `python3.10 -m pip --version` does not return error `No module named pip`. If it does happen, you need to run bootstrap as a root like this: `curl -sS https://bootstrap.pypa.io/get-pip.py | python3.10`
 
