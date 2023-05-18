@@ -1,1 +1,37 @@
-TODO
+***
+
+Click on "OAuth consent screen" (for example, here on last screen from previous step) to enter just some basic information presented in default system browser the first time script tries to access Google Photos API:
+
+<p align="center">
+  <img src="https://lh3.googleusercontent.com/pw/AJFCJaVtferWfw4dpjAGiDjFa5BwrBam-wPhpD1VDdD6Kgk0i0rECqpbDIIna1EPdX0YQDRVgBWPoO9q2LGvHOpORDNd13Eqfvs9iwVTfBFaiWuXUX99JBc=w0" alt=""/>
+</p>
+
+***
+
+<p align="center">
+  <img src="https://lh3.googleusercontent.com/kOaq8Z8Mdm6Us3MSlmGD_xAaH0NDNeTheEulBiFiyVs0stU6TrTxRoP9RWHoIpYNeIda9CWBgivHuiv0BjhuuWvXzwm2Ca3Dn8ZHkM_FUwLR1QH4Ssxk-FcSGRXdm8l4hDtaaWBNgw=w0" alt=""/>
+</p>
+
+***
+
+<p align="center">
+  <img src="https://lh3.googleusercontent.com/pw/AJFCJaV91RPWYqj_OzoVg6KK1j_cYwt_OVDmStxSUZR4YARpnbv_j0qiE-gJGXYspwOqOUHDQzJX8B4BInChdlcDyDmlRoGaaO5lL0MjhoDyXPWirmQAr3s=w0" alt=""/>
+</p>
+
+***
+
+<p align="center">
+  <img src="https://lh3.googleusercontent.com/43M7a0fwHk35GJNHCC-aVpv7bkJLPF5ucfQCN2BT5Dx9SqlHlO8KKRWBEgQfmr51bNUALOVcNxUbp-H7BNj_nkVIa8cfNxjrkkRvze2DWbG8tBvqCzbkWa22gh8TK4eooWvRV6l-XA=w0" alt=""/>
+</p>
+
+***
+
+<p align="center">
+  <img src="https://lh3.googleusercontent.com/pw/AJFCJaUXAa5suj51yjSh4vqMQj18g9UO36WNjXoLKmJjiLICcg-6Gml5Uu6aa_19SRBXk9ugLGRMM7VrYtB_DuEoxgSHejaHZW0S2uJSQtEcYUbnQyHnTHk=w0" alt=""/>
+</p>
+
+***
+
+<p align="center">
+  <img src="https://lh3.googleusercontent.com/fX8lD26n88GRXXaV-jHUc1BNxa0nKTs1qX-WSYkcLKbGEp-9PKIqB3eNlY2C4infeyv-ZHRXb8L8F1-LQWie7HN5fNyLgJpq5TLL6pbR81qiz3AqAS8GAylYYXtjPL9bITJ3LAEcKA=w0" alt=""/>
+</p>
