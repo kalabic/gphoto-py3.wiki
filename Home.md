@@ -13,7 +13,7 @@
 System browser is used for authentication and there's nothing you can do about it, you have to set default system browser to Chrome. Try others, but good luck.
 
 ## Google Photos API prerequisites
-Make sure all parts of your Google Cloud project are configured:
+Official documentation is here: [Get started with REST](https://developers.google.com/photos/library/guides/get-started). On this wiki are pages with steps with screenshots to make sure all parts of your Google Cloud project are configured:
 1. [[Create Google Cloud Project|Create Google Cloud Project]]
 2. [[Configure OAuth Consent Screen And Publish|Configure OAuth Consent Screen And Publish]]
 3. [[Create OAuth Credentials|Create OAuth Credentials]]
