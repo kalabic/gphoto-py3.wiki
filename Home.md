@@ -10,4 +10,4 @@ Make sure all these parts are configured, one by one:
 1. [[Windows Environment|Windows Environment]]
 2. [[Create Google Cloud Project|Create Google Cloud Project]]
 3. [[Configure OAuth Consent Screen And Publish|Configure OAuth Consent Screen And Publish]]
-4. [[OAuth Credentials|OAuth Credentials]]
+4. [[Create OAuth Credentials|Create OAuth Credentials]]
