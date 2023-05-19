@@ -23,9 +23,9 @@ Get familiar with Google's Cloud platform because Google Photos REST APIs the sc
 At last don't forget to update client id and client secret in `auth/client_id.json`. Authentication token will be saved in `auth/token.json`. It is possible to tell the script to use these files from different paths, but there is no need.
 
 ## Authenticate And Give Permissions
-Assuming you are now in working python shell, `pipenv install` worked without issues and `client_id.json` is updated, the `upload.py` script is ready to run.
+Assuming you are now in working python shell, `pipenv install` worked without issues and `client_id.json` is updated, the `gphoto.py` script is ready to run.
 
-The first time `python upload.py --auth` is run (from python shell) [OAuth consent screen](https://support.google.com/cloud/answer/10311615) is opened in default system browser.
+The first time `python gphoto.py --auth` is run (from python shell) [OAuth consent screen](https://support.google.com/cloud/answer/10311615) is opened in default system browser.
 - Choose Google account for which photos will be uploaded.
 - On second screen click "Show Advanced" and "Go to 'my project' (unsafe)".
 - Select all options to give upload permissions to the script and continue.
@@ -48,7 +48,7 @@ With everything previously configured, authentication should work without issues
 **NOTE:** Script can only upload to albums that it has created, it will automatically create a **NEW** album during first upload. It does not have permission to upload to albums user has created manually through Google Photos web page. Pay attention to "IS WRITABLE?" value when listing all albums using "--ls" option.
 
 ```
-     Upload a photo: upload.py --up --album myalbum myphoto.jpeg
-    List all albums: upload.py --ls
-List items in album: upload.py --ls --album myalbum
+     Upload a photo: gphoto.py --up --album myalbum myphoto.jpeg
+    List all albums: gphoto.py --ls
+List items in album: gphoto.py --ls --album myalbum
 ```
