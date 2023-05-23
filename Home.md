@@ -1,6 +1,17 @@
 ## gphotopy
-- ### Wrapper for `gphoto.py`.
-  Add its directory to `PATH` and use with the same command line arguments like `gphoto.py` from command line (see help: `gphotopy -h`).
+- ### Wrapper for `gphoto.py`
+  Add its directory to `PATH` and use with the same command line arguments like `gphoto.py` (see help: `gphotopy -h`). It can be used from any folder on the system, since it always activates Python virtual environment inside source directory where it was installed.
+
+## gphoto.py
+- ### Python script that can be run with or without Python virtual environment
+  Not recommended, but if you choose you can run script directly, with or without Python virtual environments.
+
+**NOTE:** Before you can use virtual environment, you need to explicitly activate it:
+- On Unix or MacOS, using the bash shell: `source /path/to/venv/bin/activate`
+- On Unix or MacOS, using the csh shell: `source /path/to/venv/bin/activate.csh`
+- On Unix or MacOS, using the fish shell: `source /path/to/venv/bin/activate.fish`
+- On Windows using the Command Prompt: `path\to\venv\Scripts\activate.bat`
+- On Windows using PowerShell: `path\to\venv\Scripts\Activate.ps1`
 
 ## Use Chrome or Chromium
 System browser is used for authentication and there's nothing you can do about it, you have to set default system browser to Chrome. Try others, but good luck.
