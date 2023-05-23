@@ -1,3 +1,5 @@
+## OBSOLETE after last update of python script wrapper. To be deleted.
+
 ## Issue with running pipenv from Windows CMD
 After you start python shell with `python -m pipenv shell` and `pipenv --version` or `pipenv install` returns that command is not recognized, you need to add path to `pipenv` into your user local "Path" variable. If this works for you, it means `pipenv` is already in your "Path" variable and there is no need to do these steps.
 
