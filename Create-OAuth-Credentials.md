@@ -24,7 +24,7 @@ Select "Desktop app". Give it some name, it will not be presented to user, this 
 
 ***
 
-Now download credentials json file or copy/paste client ID and client secret from web page and replace default values inside `~/.config/gphoto-py3/client_is.json`.
+Now download credentials json file or copy/paste client ID and client secret from web page and replace default values inside `auth/client_is.json`.
 
 <p align="center">
   <img src="https://lh3.googleusercontent.com/RfCwv938vh1CUBKzlHKCif6z2k-gv91PMC3-tAqrhhEzmvVsvsvg9Ra9DgwA8fvzkzUzwafV2S82MKU9eIaL51Wi7uoE0LcxUhZTKOm7uRbqCMeN_8_kSVzUruMI6THDZj4vDFqxdA=w0" alt=""/>
