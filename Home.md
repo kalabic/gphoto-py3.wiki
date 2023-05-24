@@ -19,12 +19,12 @@ System browser is used for authentication and there's nothing you can do about i
 ## Google Photos API prerequisites
 This is not an application from app store where publisher/developer of the app provides API tokens to be used, you are both the user and the publisher in this case.
 
-Get familiar with Google's Cloud platform because Google Photos REST APIs the script is using require OAuth 2.0 authentication. Check official docs [Getting started with Google Photos REST APIs](https://developers.google.com/photos/library/guides/get-started) on how to be provided with **client id** and **client secret** to be stored in `~/.config/gphoto-py3/client_id.json`. Here are pages with steps with screenshots to make sure all parts of your Google Cloud project are configured:
+Get familiar with Google's Cloud platform because Google Photos REST APIs the script is using require OAuth 2.0 authentication. Check official docs [Getting started with Google Photos REST APIs](https://developers.google.com/photos/library/guides/get-started) on how to be provided with **client id** and **client secret** to be stored in `auth/client_id.json`. Here are pages with steps with screenshots to make sure all parts of your Google Cloud project are configured:
 1. - ### [[Create Google Cloud Project|Create Google Cloud Project]]
 2. - ### [[Configure OAuth Consent Screen And Publish|Configure OAuth Consent Screen And Publish]]
 3. - ### [[Create OAuth Credentials|Create OAuth Credentials]]
 
-At last don't forget to update client id and client secret in `~/.config/gphoto-py3/client_id.json`. Authentication token will be saved in `~/.config/gphoto-py3/token.json`. It is possible to tell the script to use these files from different paths, but there is no need.
+At last don't forget to update client id and client secret in `auth/client_id.json`. Authentication token will be saved in `auth/token.json`. It is possible to tell the script to use these files from different paths, but there is no need.
 
 ## Authenticate And Give Permissions
 
