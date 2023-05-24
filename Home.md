@@ -1,6 +1,6 @@
-## gphotopy
+## bin/gphotopy, bin/gphotopy.ps1
 - ### Wrapper for `gphoto.py`
-  Add its directory to `PATH` and use with the same command line arguments like `gphoto.py` (see help: `gphotopy -h`). It can be used from any folder on the system, since it always activates Python virtual environment inside source directory where it was installed.
+  Add 'bin' subdirectory with native shell scripts to your PATH environment variable. Run them with the same command line arguments like `gphoto.py` (see help: `gphotopy -h`). Native shell scripts always activate Python virtual environment inside directory where Python script is installed.
 
 ## gphoto.py
 - ### Python script that can be run with or without Python virtual environment
